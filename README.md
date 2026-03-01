@@ -21,7 +21,7 @@
 
 ### Тестирование
 
-![](https://github.com/Pank-cake/Laboratory_1/blob/main/Test/Test1.PNG)
+![](https://github.com/Pank-cake/Lab_2/blob/main/Test/Test1.PNG)
 
 
 # Задание 2. List.fold
@@ -43,6 +43,6 @@
 
 ### Тестирование
 
-![](https://github.com/Pank-cake/Laboratory_1/blob/main/Test/Test2.PNG)
+![](https://github.com/Pank-cake/Lab_2/blob/main/Test/Test2.PNG)
 
 
